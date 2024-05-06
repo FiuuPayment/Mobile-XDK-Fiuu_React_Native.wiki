@@ -1,1 +1,1 @@
-Welcome to the Mobile-XDK-Fiuu_React_Native wiki!
+See: [Installation Guide](https://github.com/FiuuPayment/Mobile-XDK-Fiuu_React_Native/wiki/Installation-Guide)
